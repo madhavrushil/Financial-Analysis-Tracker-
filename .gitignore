@@ -1,0 +1,23 @@
+# SQLite database
+data/finance.db
+
+# Python cache and byte-code
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+build/
+dist/
+*.egg-info/
+
+# Streamlit local config
+.streamlit/
+
+# OS specific files
+.DS_Store
+Thumbs.db
+desktop.ini
